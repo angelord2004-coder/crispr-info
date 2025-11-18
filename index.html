@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infografía: CRISPR y el Caso KJ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .chart-container {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      height: 300px;
+      max-height: 400px;
+    }
+    @media (min-width: 768px) {
+      .chart-container {
+        height: 350px;
+      }
+    }
+    .flow-step {
+      transition: all 0.3s ease;
+    }
+    .flow-step:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <main class="max-w-5xl mx-auto p-4 md:p-8">
+
+    <header class="text-center my-12">
+      <h1 class="text-4xl md:text-6xl font-black text-gray-900 leading-tight">
+        CRISPR: <span class="text-[#FF5733]">Reescribiendo</span> el Código de la Vida
+      </h1>
+      <p class="text-xl md:text-2xl font-semibold text-[#3357FF] mt-4">
+        Un Avance Histórico: El Caso del Bebé KJ
+      </p>
+    </header>
+
+    <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4 flex items-center">
+        ¿Qué es CRISPR-Cas9?
+        <button id="simplify-crispr" class="ml-4 text-sm font-semibold bg-[#FF33A1] text-white py-1 px-3 rounded-full hover:bg-pink-700 transition duration-150 whitespace-nowrap">
+          Simplificar con ✨Gemini
+        </button>
+      </h2>
+      <p class="text-lg text-gray-700 mb-6">
+        CRISPR son las siglas de "Repeticiones Palindrómicas Cortas Agrupadas y Regularmente Espaciadas". Es un sistema de defensa natural de las bacterias adaptado a un laboratorio. Funciona como unas "tijeras moleculares" guiadas que permiten a los científicos editar el ADN con una precisión sin precedentes.
+      </p>
+      
+      <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">El Mecanismo: Las Tijeras Moleculares</h3>
+      <div class="flex flex-col md:flex-row justify-around items-center space-y-4 md:space-y-0 md:space-x-4">
+        
+        <div class="flow-step text-center p-4 bg-blue-50 rounded-lg shadow-sm w-full md:w-1/3">
+          <div class="text-4xl mb-2">1.</div>
+          <h4 class="text-lg font-bold text-[#3357FF]">Guía (gRNA)</h4>
+          <p class="text-sm text-gray-600">Un ARN programado actúa como un GPS, localizando el punto exacto del ADN a modificar.</p>
+        </div>
+        
+        <div class="text-2xl font-bold text-gray-400 hidden md:block">&rarr;</div>
+        
+        <div class="flow-step text-center p-4 bg-blue-50 rounded-lg shadow-sm w-full md:w-1/3">
+          <div class="text-4xl mb-2">2.</div>
+          <h4 class="text-lg font-bold text-[#3357FF]">Corte (Cas9)</h4>
+          <p class="text-sm text-gray-600">La proteína Cas9 corta la doble hélice del ADN en la ubicación indicada por la guía.</p>
+        </div>
+        
+        <div class="text-2xl font-bold text-gray-400 hidden md:block">&rarr;</div>
+        
+        <div class="flow-step text-center p-4 bg-blue-50 rounded-lg shadow-sm w-full md:w-1/3">
+          <div class="text-4xl mb-2">3.</div>
+          <h4 class="text-lg font-bold text-[#3357FF]">Reparación</h4>
+          <p class="text-sm text-gray-600">La célula repara el corte, permitiendo inactivar un gen o insertar una versión correcta.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4 flex items-center">
+        El Desafío: El Caso de KJ
+        <button id="simplify-kj" class="ml-4 text-sm font-semibold bg-[#FF33A1] text-white py-1 px-3 rounded-full hover:bg-pink-700 transition duration-150 whitespace-nowrap">
+          Simplificar con ✨Gemini
+        </button>
+      </h2>
+      <p class="text-lg text-gray-700 mb-6">
+        KJ (Kyle Jesse) fue diagnosticado al nacer con una enfermedad genética ultra rara y mortal: la Deficiencia de Carbamoil Fosfato Sintetasa 1 (CPS1). Su cuerpo no podía procesar el amonio, una sustancia tóxica que, al acumularse, causa daño cerebral grave.
+      </p>
+      
+      <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">La Cascada de la Enfermedad</h3>
+      <div class="flex flex-col md:flex-row justify-around items-center space-y-4 md:space-y-0 md:space-x-4">
+        
+        <div class="flow-step text-center p-4 bg-red-50 rounded-lg shadow-sm w-full md:w-1/4">
+          <h4 class="text-lg font-bold text-[#FF5733]">Mutación Gen CPS1</h4>
+          <p class="text-sm text-gray-600">Impide la producción de la enzima CPS1.</p>
+        </div>
+        
+        <div class="text-2xl font-bold text-red-400 hidden md:block">&rarr;</div>
+        
+        <div class="flow-step text-center p-4 bg-red-50 rounded-lg shadow-sm w-full md:w-1/4">
+          <h4 class="text-lg font-bold text-[#FF5733]">Sin Enzima Funcional</h4>
+          <p class="text-sm text-gray-600">El ciclo de la urea se rompe.</p>
+        </div>
+        
+        <div class="text-2xl font-bold text-red-400 hidden md:block">&rarr;</div>
+        
+        <div class="flow-step text-center p-4 bg-red-50 rounded-lg shadow-sm w-full md:w-1/4">
+          <h4 class="text-lg font-bold text-[#FF5733]">Amonio Tóxico</h4>
+          <p class="text-sm text-gray-600">Se acumula en la sangre (hiperamoniemia).</p>
+        </div>
+
+        <div class="text-2xl font-bold text-red-400 hidden md:block">&rarr;</div>
+        
+        <div class="flow-step text-center p-4 bg-red-50 rounded-lg shadow-sm w-full md:w-1/4">
+          <h4 class="text-lg font-bold text-[#FF5733]">Daño Cerebral</h4>
+          <p class="text-sm text-gray-600">Riesgo de vida o muerte.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">La Solución: Edición de Bases Personalizada</h2>
+      <p class="text-lg text-gray-700 mb-6">
+        En un tiempo récord de seis meses, un equipo de CHOP y Penn diseñó una terapia. En lugar de usar Cas9 para *cortar* el ADN (lo que conlleva riesgos), usaron una técnica más nueva llamada **Edición de Bases**. Esta técnica cambia químicamente una sola "letra" (base) del ADN, corrigiendo la mutación de KJ con precisión quirúrgica sin romper la doble hélice.
+      </p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="border border-gray-200 rounded-lg p-6">
+          <h3 class="text-2xl font-bold text-center text-gray-800 mb-4">CRISPR-Cas9 Estándar</h3>
+          <p class="text-center text-5xl mb-4">✂️</p>
+          <p class="text-gray-600 text-center">Corta ambas hebras del ADN para inactivar un gen. Es como usar tijeras.</p>
+        </div>
+        
+        <div class="border-2 border-[#3357FF] rounded-lg p-6 bg-blue-50">
+          <h3 class="text-2xl font-bold text-center text-[#3357FF] mb-4">Edición de Bases (Usada en KJ)</h3>
+          <p class="text-center text-5xl mb-4">✏️</p>
+          <p class="text-gray-700 text-center">Corrige una sola "letra" del ADN sin cortar la doble hélice. Es como usar un lápiz y una goma de borrar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Resultados Históricos: Antes y Después</h2>
+      <p class="text-lg text-gray-700 mb-6">
+        Tras la terapia, los resultados de KJ fueron transformadores. El tratamiento normalizó sus niveles de amonio, permitiéndole vivir y crecer como un niño sano, sin las restricciones dietéticas extremas que antes necesitaba para sobrevivir.
+      </p>
+      <div class="chart-container">
+        <canvas id="resultsChart"></canvas>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">El Futuro de CRISPR: Más Allá de KJ</h2>
+      <p class="text-lg text-gray-700 mb-6">
+        El éxito del caso de KJ valida la promesa de CRISPR para curar miles de enfermedades monogénicas (causadas por un solo gen). La tecnología ya está avanzando rápidamente en múltiples campos, desde la medicina hasta la agricultura.
+      </p>
+      <div class="chart-container">
+        <canvas id="applicationsChart"></canvas>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">El Debate Ético: Somático vs. Germinal</h2>
+      <p class="text-lg text-gray-700 mb-6">
+        Un punto crucial del caso de KJ es que se trató de una **edición somática**: solo se modificaron las células de su hígado. Estos cambios no son hereditarios. El gran debate ético global se centra en la **edición de línea germinal** (óvulos, esperma o embriones), que alteraría el genoma de todas las generaciones futuras.
+      </p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+        <div class="border-2 border-[#33FF57] rounded-lg p-6 bg-green-50">
+          <h3 class="text-2xl font-bold text-center text-green-700 mb-4">Edición Somática (El caso KJ) ✅</h3>
+          <p class="text-gray-700">Modifica células específicas del cuerpo (hígado, sangre, etc.) para tratar una enfermedad en un individuo.</p>
+          <p class="text-gray-700 font-bold mt-2">No es hereditario.</p>
+          <p class="text-gray-700 font-semibold mt-2">Ampliamente aceptado para uso terapéutico.</p>
+        </div>
+        
+        <div class="border-2 border-[#FF33A1] rounded-lg p-6 bg-pink-50">
+          <h3 class="text-2xl font-bold text-center text-pink-700 mb-4">Edición Germinal (El Debate) ❌</h3>
+          <p class="text-gray-700">Modifica embriones, óvulos o esperma, afectando a todas las células del individuo resultante.</p>
+          <p class="text-gray-700 font-bold mt-2">Es hereditario y permanente para la descendencia.</p>
+          <p class="text-gray-700 font-semibold mt-2">Prohibido clínicamente en la mayoría del mundo.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center mt-12 py-8 border-t border-gray-300">
+      <h3 class="text-2xl font-bold text-gray-900 mb-4">Conclusión: Una Nueva Era</h3>
+      <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-6">
+        El caso de KJ es un testimonio de la rapidez con la que la biotecnología puede transformarse desde un descubrimiento de laboratorio hasta una cura que salva vidas. Es el comienzo de la medicina genética personalizada.
+      </p>
+      <h4 class="text-lg font-semibold text-gray-800 mb-2">Recursos para saber más:</h4>
+      <ul class="text-gray-600">
+        <li>Libro: "Una Grieta en la Creación" (Jennifer Doudna)</li>
+        <li>Instituciones: Innovative Genomics Institute (IGI), CHOP</li>
+        <li>Revista: The New England Journal of Medicine (NEJM)</li>
+      </ul>
+    </footer>
+    
+    <!-- Floating Explanation Box (Gemini LLM Output) -->
+    <div id="llm_explanation_box" class="fixed bottom-4 right-4 bg-[#33FF57] text-gray-900 p-4 rounded-lg shadow-xl max-w-sm hidden z-50 transition-all duration-300 transform translate-y-full opacity-0 border-4 border-white">
+        <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold text-gray-900">✨ Explicación Simplificada</h3>
+            <button onclick="document.getElementById('llm_explanation_box').style.display='none'; document.getElementById('llm_explanation_box').classList.remove('translate-y-0', 'opacity-100'); document.getElementById('llm_explanation_box').classList.add('translate-y-full', 'opacity-0');" class="text-gray-900 hover:text-[#FF5733] font-bold text-2xl leading-none">&times;</button>
+        </div>
+        <p id="llm_content" class="text-sm"></p>
+        <p id="llm_loading" class="text-sm font-semibold mt-2 hidden text-gray-900">Cargando explicación de Gemini...</p>
+    </div>
+
+  </main>
+
+  <script>
+    (function() {
+
+      const apiKey = ""
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+      async function exponentialBackoffFetch(url, options, retries = 5, delay = 1000) {
+        for (let i = 0; i < retries; i++) {
+          try {
+            const response = await fetch(url, options);
+            if (response.status !== 429) {
+              return response;
+            }
+            if (i < retries - 1) {
+              await new Promise(resolve => setTimeout(resolve, delay));
+              delay *= 2;
+            } else {
+              throw new Error('Maximum retries reached for rate limit.');
+            }
+          } catch (error) {
+            if (i < retries - 1) {
+              await new Promise(resolve => setTimeout(resolve, delay));
+              delay *= 2;
+            } else {
+              throw error;
+            }
+          }
+        }
+        throw new Error('Fetch failed after multiple retries.');
+      }
+
+      async function simplifyConceptAndDisplay(concept, context) {
+        const box = document.getElementById('llm_explanation_box');
+        const content = document.getElementById('llm_content');
+        const loading = document.getElementById('llm_loading');
+
+        content.textContent = '';
+        box.style.display = 'block';
+        setTimeout(() => {
+          box.classList.add('translate-y-0', 'opacity-100');
+          box.classList.remove('translate-y-full', 'opacity-0');
+        }, 10);
+        loading.style.display = 'block';
+
+        const systemPrompt = "Eres un experto divulgador científico que explica conceptos de genética de forma muy clara y concisa. Responde en un tono amigable. Tu respuesta debe ser solo el texto simplificado, de no más de 3 frases y en español.";
+        const userQuery = `Explica de forma sencilla: ${concept}. Contexto: ${context}`;
+
+        const payload = {
+          contents: [{ parts: [{ text: userQuery }] }],
+          systemInstruction: {
+            parts: [{ text: systemPrompt }]
+          },
+        };
+
+        try {
+          const response = await exponentialBackoffFetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+
+          const result = await response.json();
+          const text = result.candidates?.[0]?.content?.parts?.[0]?.text || "No fue posible generar una explicación. Inténtalo de nuevo.";
+          content.textContent = text;
+        } catch (error) {
+          console.error('Gemini API Error:', error);
+          content.textContent = 'Error al conectar con la IA. Por favor, revisa la consola para más detalles.';
+        } finally {
+          loading.style.display = 'none';
+        }
+      }
+
+      document.getElementById('simplify-crispr').addEventListener('click', () => {
+        simplifyConceptAndDisplay(
+          "Mecanismo de acción de CRISPR-Cas9: Guía, Corte y Reparación",
+          "El sistema usa ARN guía para localizar un punto en el ADN y la enzima Cas9 para cortarlo, permitiendo la reparación o inserción de ADN nuevo."
+        );
+      });
+
+      document.getElementById('simplify-kj').addEventListener('click', () => {
+        simplifyConceptAndDisplay(
+          "Deficiencia de Carbamoil Fosfato Sintetasa 1 (CPS1) e Hiperamoniemia",
+          "Es una enfermedad rara donde una mutación impide producir la enzima CPS1 en el hígado, lo que causa que el amonio tóxico se acumule en la sangre."
+        );
+      });
+
+
+      const tooltipCallback = {
+        plugins: {
+          tooltip: {
+            callbacks: {
+              title: function(tooltipItems) {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                  return label.join(' ');
+                } else {
+                  return label;
+                }
+              }
+            }
+          }
+        }
+      };
+
+      function wrapLabel(label, maxLength = 16) {
+        if (label.length <= maxLength) {
+          return label;
+        }
+        const words = label.split(' ');
+        const lines = [];
+        let currentLine = '';
+        for (const word of words) {
+          if ((currentLine + ' ' + word).length > maxLength && currentLine.length > 0) {
+            lines.push(currentLine);
+            currentLine = word;
+          } else {
+            currentLine = currentLine.length === 0 ? word : currentLine + ' ' + word;
+          }
+        }
+        lines.push(currentLine);
+        return lines;
+      }
+
+      const resultsCtx = document.getElementById('resultsChart').getContext('2d');
+      new Chart(resultsCtx, {
+        type: 'bar',
+        data: {
+          labels: ['Nivel de Amonio', 'Tolerancia a Dieta', 'Síntomas Clínicos'],
+          datasets: [
+            {
+              label: 'Antes del Tratamiento',
+              data: [10, 2, 10], 
+              backgroundColor: '#3357FF',
+              borderColor: '#3357FF',
+              borderWidth: 1
+            },
+            {
+              label: 'Después del Tratamiento',
+              data: [1, 10, 1], 
+              backgroundColor: '#33FF57',
+              borderColor: '#33FF57',
+              borderWidth: 1
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: {
+                callback: function(value) {
+                  if (value === 10) return 'Alto / Grave';
+                  if (value === 1) return 'Normal / Ninguno';
+                  if (value === 2) return 'Bajo / Restringido';
+                  return '';
+                }
+              }
+            }
+          },
+          ...tooltipCallback
+        }
+      });
+
+      const applicationsCtx = document.getElementById('applicationsChart').getContext('2d');
+      const rawLabels = ['Medicina Humana (Terapias)', 'Agricultura (Cultivos)', 'Investigación Básica (Modelado)'];
+      new Chart(applicationsCtx, {
+        type: 'doughnut',
+        data: {
+          labels: rawLabels.map(l => wrapLabel(l)),
+          datasets: [{
+            label: 'Áreas de Aplicación',
+            data: [50, 30, 20],
+            backgroundColor: [
+              '#FF5733',
+              '#33FF57',
+              '#3357FF'
+            ],
+            hoverOffset: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          ...tooltipCallback
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
